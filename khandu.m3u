@@ -131,10 +131,12 @@ https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9marlygv8h/liveabr/playlist.m3u8
 #EXTVLCOPT:http-referrer=http://jio.com/
 https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8
 
-#EXTINF:-1 tvg-name="Lokshahi Marathi" tvg-id="1293" tvg-logo="http://img.media.jio.com/imagespublic/70/29/301629_1707138809741_p_medium.jpg"group-title="News"provider-languages="Marathi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",Lokshahi Marathi
-#EXTVLCOPT:http-user-agent=okhttp/4.2.2
-#EXTVLCOPT:http-referrer=http://jio.com/
-https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8
+#EXTINF:-1 tvg-id="1293" tvg-name="Lokshahi News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Lokshahi_News.png" group-title="Marathi", Lokshahi News
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=null:null
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0 okhttp/4.2.2
+https://allinonereborn2.online/jiotv-m3u/jtv5.mpd?id=1293
 
 #EXTINF:-1 tvg-id="3095" tvg-name="NDTV Marathi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/NDTV_Marathi.png" group-title="Marathi", NDTV Marathi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -145,11 +147,12 @@ https://allinonereborn2.online/jiotv-m3u/jtv5.mpd?id=3095
  
 
 
-
-#EXTINF:-1 tvg-name="Pudhari News"tvg-id="2935" tvg-logo="http://img.media.jio.com/imagespublic/26/42/301608_1705348850117_p_medium.jpg"group-title="News"provider-languages="Marathi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",Pudhari News
-#EXTVLCOPT:http-user-agent=okhttp/4.2.2
-#EXTVLCOPT:http-referrer=http://jio.com/
-http://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="2935" tvg-name="Pudhari News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Pudhari_News.png" group-title="Marathi", Pudhari News
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=null:null
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0 okhttp/4.2.2
+https://allinonereborn2.online/jiotv-m3u/jtv5.mpd?id=2935
 
 
 
