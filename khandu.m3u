@@ -92,12 +92,18 @@ http://sflex.fun/Sflex-Jio/304091/manifest.mpd
 https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8
 
 
-#EXTINF:-1 tvg-name="Awaaz India" tvg-id="3332" tvg-logo="http://awaazindiatv.com/wp-content/uploads/2021/03/awaazindiatv.png" group-title="News"provider-languages="Marathi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",Awaaz India
+
+#EXTINF:-1 tvg-name="Lord Buddha TV" tvg-id="" tvg-logo="https://raw.githubusercontent.com/kshitij0010-c/home/refs/heads/main/Lord%20Buddha%20TV%20Emblem.png" group-title="News" provider-languages="Marathi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",Lord Buddha TV
+#EXTVLCOPT:http-user-agent=okhttp/4.2.2
+#EXTVLCOPT:http-referrer=http://jio.com/
+https://lordbuddhatv.livebox.co.in/lordbuddhatvhls/live.m3u8
+
+#EXTINF:-1 tvg-name="Awaaz India" tvg-id="" tvg-logo="http://awaazindiatv.com/wp-content/uploads/2021/03/awaazindiatv.png" group-title="News"provider-languages="Marathi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",Awaaz India
 #EXTVLCOPT:http-user-agent=okhttp/4.2.2
 #EXTVLCOPT:http-referrer=http://jio.com/
 http://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 
-#EXTINF:-1 tvg-name="Awaaz India" tvg-id="3332" tvg-logo="http://awaazindiatv.com/wp-content/uploads/2021/03/awaazindiatv.png" group-title="News"provider-languages="Marathi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",Awaaz India
+#EXTINF:-1 tvg-name="Awaaz India" tvg-id="" tvg-logo="http://awaazindiatv.com/wp-content/uploads/2021/03/awaazindiatv.png" group-title="News"provider-languages="Marathi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",Awaaz India
 #EXTVLCOPT:http-user-agent=okhttp/4.2.2
 #EXTVLCOPT:http-referrer=http://jio.com/
 http://live1.ottlive.co.in/awaazindia/tracks-v1a1/mono.m3u8
