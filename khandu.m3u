@@ -5,7 +5,7 @@
 #EXTM3U x-tvg-url="https://iptv-epg.org/files/epg-ediaokgxtk.xml.gz"
 #EXTM3U x-tvg-url="https://rb.gy/hspor2"
 
-#EXTINF:-1 tvg-name="Drishyam: The Conclusion" tvg-id="" tvg-logo="https://c.tenor.com/qHawsCdmhB0AAAAC/tenor.gif" group-title="Kshitij0010", Drishyam: The Conclusion
+#EXTINF:-1 tvg-name="Local" tvg-id="" tvg-logo="https://c.tenor.com/qHawsCdmhB0AAAAC/tenor.gif" group-title="Kshitij0010", Local
 #EXTVLCOPT:http-user-agent=okhttp/4.2.2
 https://raw.githubusercontent.com/kshitij0010-c/home/main/ChingleeTV.mp4
 
