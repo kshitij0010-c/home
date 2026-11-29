@@ -75,13 +75,11 @@ http://sflex.fun/Sflex-Jio/300397/manifest.mpd
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=okhttp/4.2.2&Referer=http://jio.com/&Origin=http://jio.com/
 http://sflex.fun/Sflex-Jio/302094/manifest.mpd
 
-#EXTINF:-1 tvg-id="1358" tvg-name="Zee Talkies HD" tvg-logo="http://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8afbf5d35d83410e9ee9597d9645d3be/version/0" group-title="Movies",Zee Talkies HD
-#KODIPROP:inputstream=inputstream.adaptive
+#EXTINF:-1 tvg-id="1358" tvg-logo="https://img.media.jio.com/tvpimages/82/8/304091_1768289477560_l_medium.jpg" group-title="Movies" tvg-language="Marathi",Zee Talkies HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=dafe382cbbc24dd7a4c01ab8db18f7f7:2a5a0eff0db002da22d4e64e60294426
-http://d2o8pibksxtln6.cloudfront.net/live/media/Zee_Talkies_HD/dash/Zee_Talkies_HD.mpd
+#KODIPROP:inputstream.adaptive.license_key=784d6511ea4d5941a3f9314bf3fa4b90:7e09f01537acdee0dad3ade6a6e0a31d,4e0f0739a3af56e99880d55741f6d93d:39b3272f860c3cc1f35c2b7465333709,99f70585a63354afa003d58566b0c40d:4e4b2881e4b5061d5cc8bdc9d47d0e9a,344307eee6615e06a36194ad4290c445:0a279a2096e60b28b32c23f062051b3b,3da15a5b9a6d5b57a54c3a69342130d4:0168bebf1d0d8b8130c6d16ec7c1a7ec
+http://sflex.fun/Sflex-Jio/304091/manifest.mpd
 
 
 #EXTINF:-1 tvg-name="Shemaroo Marathi Bana"tvg-id="1452"tvg-logo="http://img.media.jio.com/imagespublic/22/75/301206_1646912412048_p_medium.jpg" group-title="Movies" provider-languages="Marathi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",Shemaroo Marathi Bana
