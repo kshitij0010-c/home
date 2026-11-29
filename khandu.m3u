@@ -1060,11 +1060,14 @@ http://sflex.fun/Sflex-Jio/302089/manifest.mpd
 http://sflex.fun/Sflex-Jio/302076/manifest.mpd
 
 
-#EXTINF:-1 tvg-name="Sony BBC Earth HD"tvg-id="821"tvg-logo="http://img.media.jio.com/tvpimages/70/82/304242_1787560791747_l_medium.jpg"group-title="Infotainment"provider-languages="Hindi,English", Sony BBC Earth HD
+#EXTINF:-1 tvg-id="821" tvg-name="Sony BBC Earth HD" tvg-logo="https://img.media.jio.com/tvpimages/70/82/304242_1787560791747_l_medium.jpg" group-title="Infotainment" tvg-language=" Hindi",Sony BBC Earth HD
 #KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=
-http://sonyliv.joker-verse.workers.dev/master.m3u8?id=1000009252&uid=8004188626&pass=61498d15
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1795772708~exp=1795794308~acl=/bpk-tv/SonyBBCEarthHin_BTS/WDVLive/*~hmac=be742781bc4b22506dec39fc7e351e81fae715f20b06b6c8f950a96358678498
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e52ebd9dbebb5b96827b1565ddc71438:667a38fa48fde061a98f0a87cee2bcfc,51cbb2460db55a34b2114551e74c8b3d:3c0ef75c3b616e4db83f6a48cd3b6f18,db0297d6ddab58e08ca406440c46ef19:3a25f09b0b034a5f4dc829457442fc48,646466bf74505d3fbe8f32f3cd592df1:e545270013014d6a4a65c03a8e1cf0e9,4ec5e18034ea50e2b6e6be87bddb91b2:60637da542d957af87d6f2514d743f6f
+http://sflex.fun/Sflex-Jio/304242/manifest.mpd
+
 
 #EXTINF:-1 tvg-name="EPIC TV" tvg-id="3382" tvg-logo="http://img.media.jio.com/tvpimages/19/79/304031_1776850531433_l_medium.jpg" group-title="Infotainment" provider-languages="Hindi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",EPIC TV
 #KODIPROP:inputstream=inputstream.adaptive
