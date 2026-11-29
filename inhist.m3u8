@@ -1,0 +1,29 @@
+#EXTM3U
+#EXT-X-VERSION:7
+## Created with Broadpeak BkS350 Origin Packager (version=1.15.18-32496)
+#EXT-X-MEDIA-SEQUENCE:299328856
+#EXT-X-I-FRAMES-ONLY
+#EXT-X-TARGETDURATION:6
+#USP-X-TIMESTAMP-MAP:MPEGTS=783541575,LOCAL=2026-11-29T17:25:31.769300Z
+#EXT-X-PROGRAM-DATE-TIME:2026-11-29T17:25:31.769333Z
+#EXT-X-KEY:METHOD=AES-128,URI="https://allinonereborn2.online/jtv-fetch/keyid.php?id=578"
+#EXTINF:6, no desc
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB-video=148000-299328856.ts?vb=1795813440=1795815960&__hdnea__=st=1795953875~exp=1795975475~acl=/*~hmac=6b2a40fdf36cbddd214be6a071a65e8b473bcf641c7c90b45be4051637168c27
+#EXTINF:6, no desc
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB-video=148000-299328857.ts?vb=1795813440=1795815960&__hdnea__=st=1795953875~exp=1795975475~acl=/*~hmac=6b2a40fdf36cbddd214be6a071a65e8b473bcf641c7c90b45be4051637168c27
+#EXTINF:6, no desc
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB-video=148000-299328858.ts?vb=1795813440=1795815960&__hdnea__=st=1795953875~exp=1795975475~acl=/*~hmac=6b2a40fdf36cbddd214be6a071a65e8b473bcf641c7c90b45be4051637168c27
+#EXTINF:6, no desc
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB-video=148000-299328859.ts?vb=1795813440=1795815960&__hdnea__=st=1795953875~exp=1795975475~acl=/*~hmac=6b2a40fdf36cbddd214be6a071a65e8b473bcf641c7c90b45be4051637168c27
+#EXTINF:6, no desc
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB-video=148000-299328860.ts?vb=1795813440=1795815960&__hdnea__=st=1795953875~exp=1795975475~acl=/*~hmac=6b2a40fdf36cbddd214be6a071a65e8b473bcf641c7c90b45be4051637168c27
+#EXTINF:6, no desc
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB-video=148000-299328861.ts?vb=1795813440=1795815960&__hdnea__=st=1795953875~exp=1795975475~acl=/*~hmac=6b2a40fdf36cbddd214be6a071a65e8b473bcf641c7c90b45be4051637168c27
+#EXTINF:6, no desc
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB-video=148000-299328862.ts?vb=1795813440=1795815960&__hdnea__=st=1795953875~exp=1795975475~acl=/*~hmac=6b2a40fdf36cbddd214be6a071a65e8b473bcf641c7c90b45be4051637168c27
+#EXTINF:6, no desc
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB-video=148000-299328863.ts?vb=1795813440=1795815960&__hdnea__=st=1795953875~exp=1795975475~acl=/*~hmac=6b2a40fdf36cbddd214be6a071a65e8b473bcf641c7c90b45be4051637168c27
+#EXTINF:6, no desc
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB-video=148000-299328864.ts?vb=1795813440=1795815960&__hdnea__=st=1795953875~exp=1795975475~acl=/*~hmac=6b2a40fdf36cbddd214be6a071a65e8b473bcf641c7c90b45be4051637168c27
+#EXTINF:6, no desc
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB-video=148000-299328865.ts?vb=1795813440=1795815960&__hdnea__=st=1795953875~exp=1795975475~acl=/*~hmac=6b2a40fdf36cbddd214be6a071a65e8b473bcf641c7c90b45be4051637168c27
