@@ -1,5 +1,5 @@
 
-#EXTM3U x-tvg-url="https://mitthu786.github.io/tvepg/jiotv/epg.xml.gz,https://sflex.fun/content-jiotvplus.media.jio/metadata/v2/livechannels/epg.xml.gz,http://raw.githubusercontent.com/kshitij0010-c/home/main/m.xml.gz"
+#EXTM3U x-tvg-url="https://sflex.fun/content-jiotvplus.media.jio/metadata/v2/livechannels/epg.xml.gz,http://raw.githubusercontent.com/kshitij0010-c/home/main/m.xml.gz"
 #EXTM3U x-tvg-url="https://spoo.me/Pocket-epg"
 #EXTM3U x-tvg-url="https://kliv.in/jiotv-epg"
 #EXTM3U x-tvg-url="https://iptv-epg.org/files/epg-ediaokgxtk.xml.gz"
