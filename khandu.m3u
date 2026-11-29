@@ -1,6 +1,9 @@
 
 #EXTM3U x-tvg-url="https://mitthu786.github.io/tvepg/jiotv/epg.xml.gz,https://sflex.fun/content-jiotvplus.media.jio/metadata/v2/livechannels/epg.xml.gz,http://raw.githubusercontent.com/kshitij0010-c/home/main/m.xml.gz"
-
+#EXTM3U x-tvg-url="https://spoo.me/Pocket-epg"
+#EXTM3U x-tvg-url="https://kliv.in/jiotv-epg"
+#EXTM3U x-tvg-url="https://iptv-epg.org/files/epg-ediaokgxtk.xml.gz"
+#EXTM3U x-tvg-url="https://rb.gy/hspor2"
 
 #EXTINF:-1 tvg-name="Drishyam: The Conclusion" tvg-id="" tvg-logo="https://m.media-amazon.com/images/M/MV5BYWVmZWJlNGEtYTk2MS00MGYzLTljMzEtZjU2OGJkYWU5MzEwXkEyXkFqcGc@._V1_.jpg" group-title="Kshitij0010", Drishyam: The Conclusion
 #EXTVLCOPT:http-user-agent=okhttp/4.2.2
