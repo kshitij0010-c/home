@@ -1057,7 +1057,7 @@ http://sflex.fun/Sflex-Jio/302076/manifest.mpd
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=
 http://sonyliv.joker-verse.workers.dev/master.m3u8?id=1000009252&uid=8004188626&pass=61498d15
 
-#EXTINF:-1 tvg-name="EPIC TV" tvg-id="3382" tvg-logo="http://img.media.jio.com/tvpimages/19/79/304031_1776850531433_l_medium.jpg" group-title="Entertainment"provider-languages="Hindi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",EPIC TV
+#EXTINF:-1 tvg-name="EPIC TV" tvg-id="3382" tvg-logo="http://img.media.jio.com/tvpimages/19/79/304031_1776850531433_l_medium.jpg" group-title="Infotainment" provider-languages="Hindi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",EPIC TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=okhttp/4.2.2
@@ -1068,7 +1068,7 @@ http://sflex.fun/Sflex-Jio/304031/manifest.mpd
 
 
 
-#EXTINF:-1 tvg-name="EPIC TV" tvg-id="3382" tvg-logo="http://img.media.jio.com/tvpimages/19/79/304031_1776850531433_l_medium.jpg" group-title="Entertainment"provider-languages="Hindi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",EPIC TV
+#EXTINF:-1 tvg-name="EPIC TV" tvg-id="3382" tvg-logo="http://img.media.jio.com/tvpimages/19/79/304031_1776850531433_l_medium.jpg" group-title="Infotainment" provider-languages="Hindi":http-referrer="http://jio.com/":http-user-agent="okhttp/4.2.2",EPIC TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=okhttp/4.2.2
