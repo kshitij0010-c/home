@@ -28,8 +28,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="578" tvg-name="History TV18 HD Hindi ct" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_18_Hindi.png" group-title="Infotainment", History TV18 HD Hindi ct
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB-video=148000.m3u8?vb=1795813440=1795815960 
-
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB.m3u8?start=1795693500000&end=1795696200000&srno=261126578032
 
 
 
