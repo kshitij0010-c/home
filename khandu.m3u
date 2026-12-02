@@ -9,6 +9,15 @@
 #EXTVLCOPT:http-user-agent=okhttp/4.2.2
 https://raw.githubusercontent.com/kshitij0010-c/home/main/ChingleeTV.mp4
 
+
+
+
+
+#EXTINF:-1 tvg-id="578" tvg-name="History TV18 HD Hindi" tvg-logo="https://raw.githubusercontent.com/kshitij0010-c/home/main/History_TV18_Hindi.png" group-title="Infotainment",History TV18 HD Hindi | Ancient Alien
+#EXTVLCOPT:http-user-agent=okhttp/4.2.2
+http://10.232.67.26:5001/catchup/stream/578.m3u8?start=1795693500000&end=1795696200000&srno=261126578032
+
+
 #EXTINF:-1 tvg-id="1146" group-title="Marathi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyMarathi.png",Sony Marathi SD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=70ce79e941ac5b308f3fd8fc171fa3f7:f20bf73b9339106ce55484c1d9822cfd
