@@ -73,13 +73,13 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/index.mpd
 https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/index.mpd
 
 
-#EXTINF:-1 tvg-id="1373" tvg-name="NH BLG" tvg-logo="http://img.media.jio.com/tvpimages/1/35/302071_1753185242621_l_medium.jpg" group-title="Movies",NH BL
+#EXTINF:-1 tvg-id="1373" tvg-name="NH BLG" tvg-logo="http://img.media.jio.com/tvpimages/1/35/302071_1753185242621_l_medium.jpg" group-title="Movies",NH BL1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Virat&Referer=http://www.jiotv.com/&Origin=http://www.jiotv.com/
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/blygld/HLSPartner/index.m3u8?__hdnea__=st=1794768853~exp=1794768973~acl=/*~hmac=8e89b77ed67949ca26affb6fc26f6e120f396f5bd30fe5158ff21cb6bdd0c9ff
+https://jcevents.hotstar.com/bpk-tv/JS_ColorsCineplexBollywood/JioHotstar/index.m3u8?hdnea=exp=1796319957~acl=/bpk-tv/JS_ColorsCineplexBollywood/JioHotstar*~data=ip=6jSDs1h77wRR8jsUjYwRDkShFMWh7pd9vR4AgUmDIzMflCsJfB7fOeu-userid=CSYy1aZUca5te1BgA8KTJC3Wr3MnDwkeF1WBQkco7wi4-did=K8HzRai3HIWNCjXJJnxzoUCqY0oOCYyTlSGUnW1hI2Qs-cc=in-bl=jhs-sp=HotstarBundle-ctype=live_tv-de=7-pl=web-ap=26.11.20.0-ut=paid-ttl=1800-type=paid-~hmac=cf2837f07ba1090817b693875acbcc10703487cb4c9a24637d7f8a2cb075c118
 
 
 #EXTINF:-1 tvg-id="1373" group-title="Kids" tvg-logo="https://tatalogo.pages.dev/114.png",Disney Channel2d
