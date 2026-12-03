@@ -7,7 +7,7 @@
 #EXT-X-TARGETDURATION:6
 #USP-X-TIMESTAMP-MAP:MPEGTS=7279345991,LOCAL=2026-12-02T18:29:54.809300Z
 #EXT-X-PROGRAM-DATE-TIME:2026-12-02T18:29:54.809333Z
-#EXT-X-KEY:METHOD=AES-128,URI="https://tv.media.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/hls/aes128.key-d06d456df5275baa9d2bbc348d427832-1796212800.pkey"
+#EXT-X-KEY:METHOD=AES-128,URI="https://tv.media.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/hls/aes128.key-d06d456df5275baa9d2bbc348d427832-1796212800.pkey?__hdnea__=st=1796296553~exp=1796296673~acl=/*~hmac=d5afaa1e3826f1cee176f2f3ced55f929a814dc2a1517a850df086c9863f4d2e"
 #EXTINF:6, no desc
 https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/History_18_Hindi_MOB-audio_98835_eng=98800-video=658800-299372700.ts?__hdnea__=st=1796296553~exp=1796296673~acl=/bpk-tv/History_18_Hindi_MOB/Catchup_Fallback/*~hmac=d5afaa1e3826f1cee176f2f3ced55f929a814dc2a1517a850df086c9863f4d2e
 #EXTINF:6, no desc
