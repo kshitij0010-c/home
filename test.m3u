@@ -35,12 +35,12 @@ https://cdn.jsdelivr.net/gh/kshitij0010-c/home@main/disneyhd.mpd
 https://raw.githubusercontent.com/kshitij0010-c/home/main/stargold.mpd
 
 
-#EXTINF:-1 tvg-id="146" tvg-name="History TV18 HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_HD.png" group-title="English", History TV18 HD H
+#EXTINF:-1 tvg-id="146" tvg-name="History TV18 HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_HD.png" group-title="English", History TV18 HD 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tv.media.jio.com/proxy?provider=reliance&content_id=9899988092&__hdnea__==st=1794677751~exp=1794677871~acl=/*~hmac=661300aa97c257f112f737830b7b054c5ab60c253b8dc2f0e4a653fdf951851b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d54023f9a77158a5a192c68e8d3086d6:dddf9f57a4ab5fc9c605545f13ebca94
 #EXTVLCOPT:http-extra-headers=Origin:jio.com
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/History_HD_MOB/WDVLive/index.mpd
+https://jiotvcod.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/WDVCatchup/index.mpd?begin=20261204T114500&end=20261204T123000&__hdnea__=st=1796390964~exp=1796391084~acl=/bpk-tv/History_18_Hindi_MOB/WDVCatchup/*~hmac=fa28546c9e04a61b93b69284ce4614abae3508303da8174513fa4ba651ad1e82&vbegin=1796384700&vend=1796387400
 
 #EXTINF:-1 tvg-id="151" tvg-name="Movies Now HD" tvg-logo="Movies_Now_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Movies Now HD
 #KODIPROP:inputstream=inputstream.adaptive
