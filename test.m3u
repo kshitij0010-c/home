@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/kshitij0010-c/home/main/stargold.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d54023f9a77158a5a192c68e8d3086d6:dddf9f57a4ab5fc9c605545f13ebca94
 #EXTVLCOPT:http-extra-headers=Origin:jio.com
-https://jiotvcod.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/WDVCatchup/index.mpd?begin=20261204T114500&end=20261204T123000&__hdnea__=st=1796390964~exp=1796391084~acl=/bpk-tv/History_18_Hindi_MOB/WDVCatchup/*~hmac=fa28546c9e04a61b93b69284ce4614abae3508303da8174513fa4ba651ad1e82&vbegin=1796384700&vend=1796387400
+https://jiotvcod.cdn.jio.com/bpk-tv/History_18_Hindi_MOB/WDVCatchup/index.mpd?begin=20261204T114500&end=20261204T123000&__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160&vbegin=1796384700&vend=1796387400
 
 #EXTINF:-1 tvg-id="151" tvg-name="Movies Now HD" tvg-logo="Movies_Now_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Movies Now HD
 #KODIPROP:inputstream=inputstream.adaptive
