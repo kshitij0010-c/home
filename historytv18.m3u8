@@ -6,34 +6,34 @@
 #EXT-X-TARGETDURATION:6
 #USP-X-TIMESTAMP-MAP:MPEGTS=1907631607,LOCAL=2026-12-04T06:56:36.529300Z
 #EXT-X-PROGRAM-DATE-TIME:2026-12-04T06:56:36.529333Z
-#EXT-X-KEY:METHOD=AES-128,URI="https://tv.media.jio.com/fallback/bpk-tv/SonyWAH_MOB/Fallback/hls/aes128.key-1ebb2f7e3fb45eef92477e7830865e58-1796342400.pkey"
+#EXT-X-KEY:METHOD=AES-128,URI="https://tv.media.jio.com/fallback/bpk-tv/SonyWAH_MOB/Fallback/hls/aes128.key-1ebb2f7e3fb45eef92477e7830865e58-1796342400.pkey?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160"
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091850.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091850.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091851.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091851.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091852.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091852.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091853.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091853.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091854.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091854.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091855.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091855.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091856.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091856.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091857.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091857.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091858.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091858.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091859.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091859.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091860.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091860.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091861.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091861.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091862.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091862.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091863.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091863.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
 #EXTINF:4, no desc
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091864.ts
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/Fallback/SonyWAH_MOB-audio_33636_eng=33600-video=148000-449091864.ts?__hdnea__=st=1796344210~exp=1796430610~acl=/*~hmac=1533cc0f055689a71ead8d393756cfb82e8e7cb2121a12a824d9fa538621b160
