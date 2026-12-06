@@ -1,348 +1,226 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Created with Broadpeak BkS350 Origin Packager (version=1.15.18-32496) -->
-<MPD xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:dash:schema:mpd:2011" xmlns:cenc="urn:mpeg:cenc:2013" xsi:schemaLocation="urn:mpeg:dash:schema:mpd:2011 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-DASH_schema_files/DASH-MPD.xsd" type="dynamic" availabilityStartTime="1970-01-01T00:00:00Z" publishTime="2026-12-06T13:02:19.417444Z" minimumUpdatePeriod="PT2S" timeShiftBufferDepth="PT10M" maxSegmentDuration="PT3S" minBufferTime="PT2S" profiles="urn:mpeg:dash:profile:isoff-live:2011">
+<MPD xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:dash:schema:mpd:2011" xmlns:cenc="urn:mpeg:cenc:2013" xsi:schemaLocation="urn:mpeg:dash:schema:mpd:2011 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-DASH_schema_files/DASH-MPD.xsd" type="dynamic" availabilityStartTime="1970-01-01T00:00:00Z" publishTime="2026-12-06T13:20:57.014Z" minimumUpdatePeriod="PT2S" timeShiftBufferDepth="PT1M" maxSegmentDuration="PT3S" minBufferTime="PT2S" profiles="urn:mpeg:dash:profile:isoff-live:2011,urn:com:dashif:dash264">
   <Period id="1" start="PT0S">
-    <BaseURL>https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/</BaseURL>
-    <AdaptationSet id="1" group="1" contentType="audio" lang="hi" segmentAlignment="true" audioSamplingRate="48000" mimeType="audio/mp4" codecs="mp4a.40.2" startWithSAP="1">
+    <BaseURL>https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/</BaseURL>
+    <EventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" value="40" timescale="10000000">
+      <Event presentationTime="17965631128093333" duration="1750000000" id="895402002">
+        <Signal xmlns="http://www.scte.org/schemas/35/2016">
+          <Binary>/DAlAAAAAAAAAP/wFAUAAtEvf+//3ksGUP4A8FNwEAABAwAAruxreA==</Binary>
+        </Signal>
+      </Event>
+    </EventStream>
+    <AdaptationSet id="1" group="1" contentType="audio" lang="en" segmentAlignment="true" audioSamplingRate="48000" mimeType="audio/mp4" codecs="mp4a.40.2" startWithSAP="1">
       <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
       <!-- Common Encryption -->
-      <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" cenc:default_KID="4350B9A0-3068-551B-89D2-234285E385FB"/>
+      <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" cenc:default_KID="400D0F35-4DCA-5D44-A540-CD80DB766F4C"/>
       <!-- Widevine -->
-      <ContentProtection schemeIdUri="urn:uuid:EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED">
-        <cenc:pssh>AAAAYXBzc2gBAAAA7e+LqXnWSs6jyCfc1R0h7QAAAAFDULmgMGhVG4nSI0KF44X7AAAALRIQQ1C5oDBoVRuJ0iNCheOF+yITMjAyNjA4MTBfNjAwMDAwMDAyMUjj3JWbBg==</cenc:pssh>
-      </ContentProtection>
-      <InbandEventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" value="37"/>
+      <ContentProtection schemeIdUri="urn:uuid:EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED"/>
+      <InbandEventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" value="40"/>
       <Role schemeIdUri="urn:mpeg:dash:role:2011" value="main"/>
       <SegmentTemplate timescale="48000"
-        initialization="https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/Star_Gold_HD_BTS-$RepresentationID$.dash?__hdnea__=st=1796543780~exp=1796565380~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=2cd8a46bdfbc8bf73feb63de2b3b38a75417bd15eb00d1d63c163e86e1d199d0&amp;__hdnea__=st=1796543780~exp=1796565380~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=2cd8a46bdfbc8bf73feb63de2b3b38a75417bd15eb00d1d63c163e86e1d199d0"
-        media="https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/Star_Gold_HD_BTS-$RepresentationID$-$Time$.dash?__hdnea__=st=1796543780~exp=1796565380~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=2cd8a46bdfbc8bf73feb63de2b3b38a75417bd15eb00d1d63c163e86e1d199d0&amp;__hdnea__=st=1796543780~exp=1796565380~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=2cd8a46bdfbc8bf73feb63de2b3b38a75417bd15eb00d1d63c163e86e1d199d0">
-        <!-- 2026-12-06T12:52:14.544000Z / 1796561534 - 2026-12-06T13:02:16.549312Z -->
+        initialization="https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/Disney_Channel_MOB-$RepresentationID$.dash"
+        media="https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/Disney_Channel_MOB-$RepresentationID$-$Time$.dash">
+        <!-- 2026-12-06T13:19:52.821312Z / 1796563192 - 2026-12-06T13:20:54.816000Z -->
         <SegmentTimeline>
-          <S t="86234953658112" d="96255"/>
+          <S t="86235033255423" d="96256"/>
           <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
-          <S d="95232"/>
-          <S d="96256"/>
           <S d="96257"/>
           <S d="96255"/>
-          <S d="95232"/>
           <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
           <S d="95232"/>
-          <S d="96256"/>
           <S d="96257"/>
           <S d="96255"/>
-          <S d="95232"/>
           <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
           <S d="95232"/>
-          <S d="96256"/>
           <S d="96257"/>
           <S d="96255"/>
-          <S d="95232"/>
           <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
           <S d="95232"/>
-          <S d="96256"/>
           <S d="96257"/>
           <S d="96255"/>
-          <S d="95232"/>
           <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
           <S d="95232"/>
-          <S d="96256"/>
           <S d="96257"/>
           <S d="96255"/>
-          <S d="95232"/>
           <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
           <S d="95232"/>
-          <S d="96256"/>
           <S d="96257"/>
           <S d="96255"/>
-          <S d="95232"/>
           <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
           <S d="95232"/>
-          <S d="96256"/>
           <S d="96257"/>
           <S d="96255"/>
-          <S d="95232"/>
           <S d="96256"/>
-          <S d="96257"/>
-          <S d="96255"/>
           <S d="95232"/>
-          <S d="96256"/>
           <S d="96257"/>
-          <S d="96255"/>
         </SegmentTimeline>
       </SegmentTemplate>
-      <Representation id="audio_98834_hin=98800" bandwidth="98800"/>
+      <Representation id="audio_98836_eng=98800" bandwidth="98800"/>
     </AdaptationSet>
-    <AdaptationSet id="2" group="2" contentType="video" par="16:9" minBandwidth="2498000" maxBandwidth="3928400" maxWidth="1920" maxHeight="1080" segmentAlignment="true" sar="1:1" frameRate="25" mimeType="video/mp4" codecs="hvc1.1.6.H153.B0" startWithSAP="1">
+    <AdaptationSet id="2" group="1" contentType="audio" lang="hi" segmentAlignment="true" audioSamplingRate="48000" mimeType="audio/mp4" codecs="mp4a.40.2" startWithSAP="1">
+      <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
       <!-- Common Encryption -->
-      <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" cenc:default_KID="873CFE2E-D763-5DBF-8E0C-39E22F706B34"/>
+      <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" cenc:default_KID="400D0F35-4DCA-5D44-A540-CD80DB766F4C"/>
       <!-- Widevine -->
-      <ContentProtection schemeIdUri="urn:uuid:EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED">
-        <cenc:pssh>AAAAYXBzc2gBAAAA7e+LqXnWSs6jyCfc1R0h7QAAAAGHPP4u12Ndv44MOeIvcGs0AAAALRIQhzz+LtdjXb+ODDniL3BrNCITMjAyNjA4MTBfNjAwMDAwMDAyMUjj3JWbBg==</cenc:pssh>
-      </ContentProtection>
-      <InbandEventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" value="37"/>
+      <ContentProtection schemeIdUri="urn:uuid:EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED"/>
+      <InbandEventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" value="40"/>
+      <Role schemeIdUri="urn:mpeg:dash:role:2011" value="main"/>
+      <SegmentTemplate timescale="48000"
+        initialization="https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/Disney_Channel_MOB-$RepresentationID$.dash"
+        media="https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/Disney_Channel_MOB-$RepresentationID$-$Time$.dash">
+        <!-- 2026-12-06T13:19:52.821312Z / 1796563192 - 2026-12-06T13:20:54.816000Z -->
+        <SegmentTimeline>
+          <S t="86235033255423" d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+        </SegmentTimeline>
+      </SegmentTemplate>
+      <Representation id="audio_98837_hin=98800" bandwidth="98800"/>
+    </AdaptationSet>
+    <AdaptationSet id="3" group="1" contentType="audio" lang="ta" segmentAlignment="true" audioSamplingRate="48000" mimeType="audio/mp4" codecs="mp4a.40.2" startWithSAP="1">
+      <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+      <!-- Common Encryption -->
+      <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" cenc:default_KID="400D0F35-4DCA-5D44-A540-CD80DB766F4C"/>
+      <!-- Widevine -->
+      <ContentProtection schemeIdUri="urn:uuid:EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED"/>
+      <InbandEventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" value="40"/>
+      <Role schemeIdUri="urn:mpeg:dash:role:2011" value="main"/>
+      <SegmentTemplate timescale="48000"
+        initialization="https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/Disney_Channel_MOB-$RepresentationID$.dash"
+        media="https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/Disney_Channel_MOB-$RepresentationID$-$Time$.dash">
+        <!-- 2026-12-06T13:19:52.821312Z / 1796563192 - 2026-12-06T13:20:54.816000Z -->
+        <SegmentTimeline>
+          <S t="86235033255423" d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+        </SegmentTimeline>
+      </SegmentTemplate>
+      <Representation id="audio_98838_tam=98800" bandwidth="98800"/>
+    </AdaptationSet>
+    <AdaptationSet id="4" group="1" contentType="audio" lang="te" segmentAlignment="true" audioSamplingRate="48000" mimeType="audio/mp4" codecs="mp4a.40.2" startWithSAP="1">
+      <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+      <!-- Common Encryption -->
+      <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" cenc:default_KID="400D0F35-4DCA-5D44-A540-CD80DB766F4C"/>
+      <!-- Widevine -->
+      <ContentProtection schemeIdUri="urn:uuid:EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED"/>
+      <InbandEventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" value="40"/>
+      <Role schemeIdUri="urn:mpeg:dash:role:2011" value="main"/>
+      <SegmentTemplate timescale="48000"
+        initialization="https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/Disney_Channel_MOB-$RepresentationID$.dash"
+        media="https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/Disney_Channel_MOB-$RepresentationID$-$Time$.dash">
+        <!-- 2026-12-06T13:19:52.821312Z / 1796563192 - 2026-12-06T13:20:54.816000Z -->
+        <SegmentTimeline>
+          <S t="86235033255423" d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+        </SegmentTimeline>
+      </SegmentTemplate>
+      <Representation id="audio_98839_tel=98800" bandwidth="98800"/>
+    </AdaptationSet>
+    <AdaptationSet id="5" group="2" contentType="video" par="16:9" minBandwidth="658800" maxBandwidth="1680400" maxWidth="1024" maxHeight="576" segmentAlignment="true" sar="1:1" frameRate="25" mimeType="video/mp4" startWithSAP="1">
+      <!-- Common Encryption -->
+      <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" cenc:default_KID="400D0F35-4DCA-5D44-A540-CD80DB766F4C"/>
+      <!-- Widevine -->
+      <ContentProtection schemeIdUri="urn:uuid:EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED"/>
+      <InbandEventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" value="40"/>
       <Role schemeIdUri="urn:mpeg:dash:role:2011" value="main"/>
       <SegmentTemplate timescale="600"
-        initialization="https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/Star_Gold_HD_BTS-$RepresentationID$.dash?__hdnea__=st=1796543780~exp=1796565380~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=2cd8a46bdfbc8bf73feb63de2b3b38a75417bd15eb00d1d63c163e86e1d199d0&amp;__hdnea__=st=1796543780~exp=1796565380~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=2cd8a46bdfbc8bf73feb63de2b3b38a75417bd15eb00d1d63c163e86e1d199d0"
-        media="https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/Star_Gold_HD_BTS-$RepresentationID$-$Time$.dash?__hdnea__=st=1796543780~exp=1796565380~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=2cd8a46bdfbc8bf73feb63de2b3b38a75417bd15eb00d1d63c163e86e1d199d0&amp;__hdnea__=st=1796543780~exp=1796565380~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=2cd8a46bdfbc8bf73feb63de2b3b38a75417bd15eb00d1d63c163e86e1d199d0">
-        <!-- 2026-12-06T12:52:16.528333Z / 1796561536 - 2026-12-06T13:02:16.528333Z -->
+        initialization="https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/Disney_Channel_MOB-$RepresentationID$.dash"
+        media="https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/Disney_Channel_MOB-$RepresentationID$-$Time$.dash">
+        <!-- 2026-12-06T13:19:54.808333Z / 1796563194 - 2026-12-06T13:20:54.808333Z -->
         <SegmentTimeline>
-          <S t="1077936921917" d="1200" r="299"/>
+          <S t="1077937916885" d="1200" r="29"/>
         </SegmentTimeline>
       </SegmentTemplate>
-      <Representation id="video=2498000" bandwidth="2498000" width="1280" height="720" scanType="progressive"/>
-      <Representation id="video=3928400" bandwidth="3928400" width="1920" height="1080" scanType="progressive"/>
+      <Representation id="video=658800" bandwidth="658800" width="960" height="540" codecs="avc1.4D401F" scanType="progressive"/>
+      <Representation id="video=914000" bandwidth="914000" width="1024" height="576" codecs="avc1.4D401F" scanType="progressive"/>
+      <Representation id="video=1680400" bandwidth="1680400" width="1024" height="576" codecs="avc1.64001F" scanType="progressive"/>
     </AdaptationSet>
   </Period>
-  <UTCTiming schemeIdUri="urn:mpeg:dash:utc:http-iso:2014" value="https://time.akamai.com/?iso"/>
+  <UTCTiming schemeIdUri="urn:mpeg:dash:utc:direct:2014" value="2026-12-06T13:20:57.361Z"/>
 </MPD>
