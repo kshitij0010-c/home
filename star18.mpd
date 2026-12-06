@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with Broadpeak BkS350 Origin Packager (version=1.15.18-32496) -->
+<MPD xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:dash:schema:mpd:2011" xmlns:cenc="urn:mpeg:cenc:2013" xsi:schemaLocation="urn:mpeg:dash:schema:mpd:2011 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-DASH_schema_files/DASH-MPD.xsd" type="dynamic" availabilityStartTime="1970-01-01T00:00:00Z" publishTime="2026-12-06T10:42:34.060584Z" minimumUpdatePeriod="PT2S" timeShiftBufferDepth="PT10M1.514688S" maxSegmentDuration="PT3S" minBufferTime="PT2S" profiles="urn:mpeg:dash:profile:isoff-live:2011">
+  <Period id="1" start="PT0S">
+    <BaseURL>https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/</BaseURL>
+    <EventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" value="37" timescale="10000000">
+      <Event presentationTime="17965534602093333" duration="3000000000" id="3221518162">
+        <Signal xmlns="http://www.scte.org/schemas/35/2016">
+          <Binary>/DAlAAAAAAAAAP/wFAUAAAAMf+//uKCI4H4Bm/zAAAoAAAAAUtug1w==</Binary>
+        </Signal>
+      </Event>
+      <Event presentationTime="17965534702493333" id="2324884193">
+        <Signal xmlns="http://www.scte.org/schemas/35/2016">
+          <Binary>/DAgAAAAAAAAAP/wDwUAAAAMf0//uK5SkAAKAAAAAGHfAYA=</Binary>
+        </Signal>
+      </Event>
+    </EventStream>
+    <AdaptationSet id="1" group="1" contentType="audio" lang="mr" segmentAlignment="true" audioSamplingRate="48000" mimeType="audio/mp4" codecs="mp4a.40.2" startWithSAP="1">
+      <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+      <!-- Common Encryption -->
+      <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" cenc:default_KID="D9BD450B-1B43-5481-948C-F8A2860ED59E"/>
+      <!-- Widevine -->
+      <ContentProtection schemeIdUri="urn:uuid:EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED">
+        <cenc:pssh>AAAAYXBzc2gBAAAA7e+LqXnWSs6jyCfc1R0h7QAAAAHZvUULG0NUgZSM+KKGDtWeAAAALRIQ2b1FCxtDVIGUjPiihg7VniITMjAyNjA4MTBfNjAwMDAwMDgwMkjj3JWbBg==</cenc:pssh>
+      </ContentProtection>
+      <InbandEventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" value="37"/>
+      <Role schemeIdUri="urn:mpeg:dash:role:2011" value="main"/>
+      <SegmentTemplate timescale="48000"
+        initialization="https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/Star_Pravah_Picture_HD_BTS-$RepresentationID$.dash?__hdnea__=st=1796543799~exp=1796565399~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=032a792d56d806c23eb1d49d73796d1447ac0cfc73883cee6955a50220740b35&amp;__hdnea__=st=1796543799~exp=1796565399~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=032a792d56d806c23eb1d49d73796d1447ac0cfc73883cee6955a50220740b35"
+        media="https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/Star_Pravah_Picture_HD_BTS-$RepresentationID$-$Time$.dash?__hdnea__=st=1796543799~exp=1796565399~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=032a792d56d806c23eb1d49d73796d1447ac0cfc73883cee6955a50220740b35&amp;__hdnea__=st=1796543799~exp=1796565399~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=032a792d56d806c23eb1d49d73796d1447ac0cfc73883cee6955a50220740b35">
+        <!-- 2026-12-06T10:32:30.741312Z / 1796553150 - 2026-12-06T10:42:32.256000Z -->
+        <SegmentTimeline>
+          <S t="86234551235583" d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="71680"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96256"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="1024"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+          <S d="96255"/>
+          <S d="96256"/>
+          <S d="95232"/>
+          <S d="96257"/>
+        </SegmentTimeline>
+      </SegmentTemplate>
+      <Representation id="audio_98834_Mar=98800" bandwidth="98800"/>
+    </AdaptationSet>
+    <AdaptationSet id="2" group="2" contentType="video" par="16:9" minBandwidth="2498000" maxBandwidth="3928400" maxWidth="1920" maxHeight="1080" segmentAlignment="true" sar="1:1" frameRate="25" mimeType="video/mp4" codecs="hvc1.1.6.H153.B0" startWithSAP="1">
+      <!-- Common Encryption -->
+      <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" cenc:default_KID="D38892CC-44BE-5800-AF06-07090A387BB9"/>
+      <!-- Widevine -->
+      <ContentProtection schemeIdUri="urn:uuid:EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED">
+        <cenc:pssh>AAAAYXBzc2gBAAAA7e+LqXnWSs6jyCfc1R0h7QAAAAHTiJLMRL5YAK8GBwkKOHu5AAAALRIQ04iSzES+WACvBgcJCjh7uSITMjAyNjA4MTBfNjAwMDAwMDgwMkjj3JWbBg==</cenc:pssh>
+      </ContentProtection>
+      <InbandEventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" value="37"/>
+      <Role schemeIdUri="urn:mpeg:dash:role:2011" value="main"/>
+      <SegmentTemplate timescale="600"
+        initialization="https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/Star_Pravah_Picture_HD_BTS-$RepresentationID$.dash?__hdnea__=st=1796543799~exp=1796565399~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=032a792d56d806c23eb1d49d73796d1447ac0cfc73883cee6955a50220740b35&amp;__hdnea__=st=1796543799~exp=1796565399~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=032a792d56d806c23eb1d49d73796d1447ac0cfc73883cee6955a50220740b35"
+        media="https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/Star_Pravah_Picture_HD_BTS-$RepresentationID$-$Time$.dash?__hdnea__=st=1796543799~exp=1796565399~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=032a792d56d806c23eb1d49d73796d1447ac0cfc73883cee6955a50220740b35&amp;__hdnea__=st=1796543799~exp=1796565399~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=032a792d56d806c23eb1d49d73796d1447ac0cfc73883cee6955a50220740b35">
+        <!-- 2026-12-06T10:32:30.728333Z / 1796553150 - 2026-12-06T10:42:32.248333Z -->
+        <SegmentTimeline>
+          <S t="1077931890437" d="1200" r="153"/>
+          <S d="888"/>
+          <S d="1200" r="4"/>
+          <S d="24"/>
+          <S d="1200" r="140"/>
+        </SegmentTimeline>
+      </SegmentTemplate>
+      <Representation id="video=2498000" bandwidth="2498000" width="1280" height="720" scanType="progressive"/>
+      <Representation id="video=3928400" bandwidth="3928400" width="1920" height="1080" scanType="progressive"/>
+    </AdaptationSet>
+  </Period>
+  <UTCTiming schemeIdUri="urn:mpeg:dash:utc:http-iso:2014" value="https://time.akamai.com/?iso"/>
+</MPD>
