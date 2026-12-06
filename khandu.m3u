@@ -671,7 +671,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv9.mpd?id=892
 #EXTINF:-1 tvg-name="Sony Sports Ten 3 Hindi HD" tvg-id="892" tvg-logo="http://img.media.jio.com/tvpimages/1/58/300255_1758886957880_l_medium.jpg" group-title="Sports" provider-languages="Hindi",Sony Sports Ten 3 Hindi HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=okhttp/4.2.2
-https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1796037395~acl=/*~id=43392530822190045817467407312760~hmac=d6e44398b68062c593ff20ab446dcf9e15922680b188f910b58c574bd0902112
+https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1796548718~acl=/*~id=696ce4823c4f42678875719d75b53e97-1790582360534-0198c62f387f7af1ae380d54212b0aa5~hmac=76123179c413440c521510c0c0ff3a929d56d4b27470e83689b492148eee6636
 
 
 
@@ -924,7 +924,7 @@ http://sflex.fun/Sflex-Jio/304139/manifest.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=okhttp/4.2.2 
-https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1796519983~acl=/*~id=696ce4823c4f42678875719d75b53e97-1790582360534-0198c62f387f7af1ae380d54212b0aa5~hmac=918c7f010e6779932adf83fdf50df2a9cb4bc8e4ff8371d1fc6ef91602c67763
+https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1796548718~acl=/*~id=696ce4823c4f42678875719d75b53e97-1790582360534-0198c62f387f7af1ae380d54212b0aa5~hmac=76123179c413440c521510c0c0ff3a929d56d4b27470e83689b492148eee6636
 
 
 
