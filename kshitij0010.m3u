@@ -100,9 +100,9 @@ https://streamflexsmm.in/Sflex-Jio/301229/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #EXTVLCOPT:http-user-agent=Virat
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://tv.hotstar.com
-#EXTVLCOPT:http-cookie=hdntlexp=1792317554~acl=%2f*~id=f8b233c9d1f97b8629f47cfe1ca7519a~data=hdntl~hmac=89c1c0933a904d6ee56883ebe713f645118f1be015626921a2f9796151d2ad90
-#EXTHTTP:{"Origin":"https://tv.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792317554~acl=%2f*~id=f8b233c9d1f97b8629f47cfe1ca7519a~data=hdntl~hmac=89c1c0933a904d6ee56883ebe713f645118f1be015626921a2f9796151d2ad90"}
+#EXTVLCOPT:http-extra-headers=Origin: https://hotstar.com
+#EXTVLCOPT:http-cookie=hdntl=exp=1796633185~acl=%2f*~id=2b2a82fac87bf9926e6b04343da2a2ad~data=hdntl~hmac=b7baa6406a4c8d3a7e5396f4f0f134b41592839e5ec3238e42c9182b0e232e78
+#EXTHTTP:{"Origin":"https://hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1796633185~acl=%2f*~id=2b2a82fac87bf9926e6b04343da2a2ad~data=hdntl~hmac=b7baa6406a4c8d3a7e5396f4f0f134b41592839e5ec3238e42c9182b0e232e78"}
 #KODIPROP:inputstream.adaptive.license_key=e6b31ccd0a5445b3aef9c40e5a0e0000:5f743841c396447b950d9c2be950dee0
 
 https://livetv.hotstar.com/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/index.mpd
@@ -117,7 +117,9 @@ https://livetv.hotstar.com/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f
 #KODIPROP:inputstream.adaptive.drm_legacy=com.widevine.alpha|https://apix.hotstar.com/v2/fetch/license?token=LFuX7WO0OoiodWh44wu4oBJRh2MNvV7Q5nvKYhg6p5Qm7r7HXECzLZ-7DPfD0_C3R2YYYI3YZc6xueLSJ1hyV-G6oZqiwurYvJo42OmMEL9OuqysERqNdfy_w9yw44azN9Y683lCSKwsJFI2d4tGMqYj0PbRSM9M-FrHsRu9ttK5ebhkDykFX1nPyvVT2w0gwuGfUjHp3BCHQH4maPMLDXc0gKaTUjjXd9jBUsC0AiVFNHC_8Orh9yYvftXp0F3gT0Y0pT2fvlNhwJ2gyJaS9xv3hpYEo3vj4ubg0dMSdY7kiZO-aOx6NaGADNZgNvODeqpc5v0G_eoyoc6BhtKBNzxwmaaUTnAasYJKv8zfQwurKBIdtdxBfEYld73gVQsKcTy2wP3gRifxIwQQDkjndO94JlntsvoC5OWWVH92uqdh75E2rGpCD0b0Ftmpy4jJXVy7pMQXOH63J41o4sJ0_UgZbCrIrzGUCmRIiAoJetCT9cMcoMuRjqm3p8s8D8ZYmlfcgzB3PNJ5SKGWcbOcuByq08Oq3EZ90Ej5mjPkiw==
 #EXTVLCOPT:http-user-agent=Virat
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://tv.hotstar.com
+#EXTVLCOPT:http-extra-headers=Origin: https://hotstar.com
+#EXTVLCOPT:http-cookie=hdntl=exp=1796633185~acl=%2f*~id=2b2a82fac87bf9926e6b04343da2a2ad~data=hdntl~hmac=b7baa6406a4c8d3a7e5396f4f0f134b41592839e5ec3238e42c9182b0e232e78
+#EXTHTTP:{"Origin":"https://hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1796633185~acl=%2f*~id=2b2a82fac87bf9926e6b04343da2a2ad~data=hdntl~hmac=b7baa6406a4c8d3a7e5396f4f0f134b41592839e5ec3238e42c9182b0e232e78"}
 
 https://hses3.hotstar.com/videos/disney/episode231/1260021981/1582834362871/6cec06515f9b57a3ddbde2922dc0920c/master-tv-1.mpd?hdnea=exp=1796550148~acl=%2fvideos%2fdisney%2fepisode231%2f1260021981%2a~data=ip%3dhDwVxZCp0jnvkd5kXSyQGeeeuagIa508F20olUmQu0vrI0ztcZ0Xcw6-userid%3dCSYy1aZUca5te1BgA8KTJC3Wr3MnDwkeF1WBQkco7wi4-did%3dK8HzRai3HIWNCjXJJnxzoUCqY0oOCYyTlSGUnW1hI2Qs-cc%3din-bl%3djhs-sp%3dHotstarBundle-ctype%3depisode-de%3d7-pl%3dweb-ap%3d26.11.20.0-ut%3dpaid-ttl%3d1800-type%3dpaid-~hmac=d6ff6621cf306a8e984b8511c22763b3503a596997297e6ce8ea4c9443a51451
 
