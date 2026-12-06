@@ -44,9 +44,9 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/History_HD_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="146" tvg-name="History TV18 HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_HD.png" group-title="Kshitij0010 I English",History TV18 HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|03ad094cfb6353b889919ec4908e3cbf:e5105a616fb95ce48d8de4fe9d7960ad,e5105a616fb95ce48d8de4fe9d7960ad:03ad094cfb6353b889919ec4908e3cbf
-#KODIPROP:inputstream.adaptive.license_key=03ad094cfb6353b889919ec4908e3cbf:e5105a616fb95ce48d8de4fe9d7960ad,e5105a616fb95ce48d8de4fe9d7960ad:03ad094cfb6353b889919ec4908e3cbf
-https://jiotvmblive.cdn.jio.com/bpk-tv/History_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1796545460~exp=1796567060~acl=/*~hmac=e6aea5939f0acd359ca532e12d1f13fd032469b6acc5355665bec90fa6a73b03
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e5105a616fb95ce48dbde4fe9d7960ad:03ad094cfb6353b889919ec4908e3cbf
+#KODIPROP:inputstream.adaptive.license_key=e5105a616fb95ce48dbde4fe9d7960ad:03ad094cfb6353b889919ec4908e3cbf
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_HD_MOB/WDVLive/index.mpd
 
 
 #EXTINF:-1 tvg-id="151" tvg-name="Movies Now HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Movies_Now_HD.png" group-title="Kshitij0010 I English",Movies Now HD
