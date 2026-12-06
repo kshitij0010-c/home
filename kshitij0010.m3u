@@ -58,7 +58,8 @@ https://login.bheem.tv/bpk-tv/22647/output/index.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=e6b31ccd0a5445b3aef9c40e5a0e0000:5f743841c396447b950d9c2be950dee0
 
-https://livetv.hotstar.com/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/index.mpd?aws.manifestfilter=video_height:0-1080&hdnea=st=1792150894~exp=1792221660~acl=/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/*~data=ip=BXYblQ2VLwpeQUP4Ayjwvcchsz5psjCtJtMxBq4UX3QuR6UIaN0jZzI-userid=CSYy1aZUca5te1BgA8KTJC3Wr3MnDwkeF1WBQkco7wi4-did=K8HzRai3HIWNCjXJJnxzoUCqY0oOCYyTlSGUnW1hI2Qs-cc=in-bl=jhs-sp=HotstarBundle-ctype=live_tv-de=7-pl=web-ap=26.09.23.1-ut=paid-~hmac=bbb8c74b583d5bf97f6a1779c8195f088f3e1054fcbf301e501bf6dfbd718024
+https://livetv.hotstar.com/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/index.mpd?
+
 
 
 
@@ -107,20 +108,18 @@ https://streamflexsmm.in/Sflex-Jio/301229/manifest.mpd
 https://livetv.hotstar.com/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/index.mpd
 
 
-#EXTINF:-1 tvg-id="" tvg-name="Avengers" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1540/1785251571540-h.jpg" group-title="Kids", Avengers
+#EXTINF:-1 tvg-id="" tvg-name="Avengers" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1540/1785251571540-h.jpg" group-title="Kids", Avengers1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Virat&Referer=https://www.hotstar.com/&Origin=https://tv.hotstar.com
-#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://apix.hotstar.com/v2/fetch/license?token=LFuX7WO0OoiodWh44wu4oBJRh2MNvV7Q5nvKYhg6p5Qm7r7HXECzLZ-7DPfD0_C3R2YYYI3YZc6xueLSJ1hyV-G6oZqiwurYvJo42OmMEL9OuqysERqNdfy_w9yw44azN9Y683lCSKwsJFI2d4tGMqYj0PbRSM9M-FrHsRu9ttK5ebhkDykFX1nPyvVT2w0gwuGfUjHp3BCHQH4maPMLDXc0gKaTUjjXd9jBUsC0AiVFNHC_8Orh9yYvftXp0F3gT0Y0pT2fvlNhwJ2gyJaS9xv3hpYEo3vj4ubg0dMSdY7kiZO-aOx6NaGADNZgNvODeqpc5v0G_eoyoc6BhtKBNzxwmaaUTnAasYJKv8zfQwurKBIdtdxBfEYld73gVQsKcTy2wP3gRifxIwQQDkjndO94JlntsvoC5OWWVH92uqdh75E2rGpCD0b0Ftmpy4jJXVy7pMQXOH63J41o4sJ0_UgZbCrIrzGUCmRIiAoJetCT9cMcoMuRjqm3p8s8D8ZYmlfcgzB3PNJ5SKGWcbOcuByq08Oq3EZ90Ej5mjPkiw==
+#KODIPROP:inputstream.adaptive.drm_legacy=com.widevine.alpha|https://apix.hotstar.com/v2/fetch/license?token=LFuX7WO0OoiodWh44wu4oBJRh2MNvV7Q5nvKYhg6p5Qm7r7HXECzLZ-7DPfD0_C3R2YYYI3YZc6xueLSJ1hyV-G6oZqiwurYvJo42OmMEL9OuqysERqNdfy_w9yw44azN9Y683lCSKwsJFI2d4tGMqYj0PbRSM9M-FrHsRu9ttK5ebhkDykFX1nPyvVT2w0gwuGfUjHp3BCHQH4maPMLDXc0gKaTUjjXd9jBUsC0AiVFNHC_8Orh9yYvftXp0F3gT0Y0pT2fvlNhwJ2gyJaS9xv3hpYEo3vj4ubg0dMSdY7kiZO-aOx6NaGADNZgNvODeqpc5v0G_eoyoc6BhtKBNzxwmaaUTnAasYJKv8zfQwurKBIdtdxBfEYld73gVQsKcTy2wP3gRifxIwQQDkjndO94JlntsvoC5OWWVH92uqdh75E2rGpCD0b0Ftmpy4jJXVy7pMQXOH63J41o4sJ0_UgZbCrIrzGUCmRIiAoJetCT9cMcoMuRjqm3p8s8D8ZYmlfcgzB3PNJ5SKGWcbOcuByq08Oq3EZ90Ej5mjPkiw==
 #EXTVLCOPT:http-user-agent=Virat
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-extra-headers=Origin: https://tv.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792218885~raf=1792217685~acl=/videos/hotstarint/v3/1260014891/1260031491/1753693778435/52c00cab79ea700623db005b11805403~ttl=1800~type=paid~data=ip=iALAYPZ0VU3awg4hOlxFpbn7VR48yBvPdJ4WqrL3GcjUv93ztUajckM-userid=CSYy1aZUca5te1BgA8KTJC3Wr3MnDwkeF1WBQkco7wi4-did=K8HzRai3HIWNCjXJJnxzoUCqY0oOCYyTlSGUnW1hI2Qs-cc=in-bl=jhs-sp=HotstarBundle-ctype=episode-de=7-pl=web-ap=26.09.23.1-ut=paid-~hmac=7891dd6b24bb28f34833245f60c2efb2f2550cba1d81dd0412942454dbe9ef28
-#EXTHTTP:{"Origin":"https://tv.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntlexp=1792218885~raf=1792217685~acl=/videos/hotstarint/v3/1260014891/1260031491/1753693778435/52c00cab79ea700623db005b11805403~ttl=1800~type=paid~data=ip=iALAYPZ0VU3awg4hOlxFpbn7VR48yBvPdJ4WqrL3GcjUv93ztUajckM-userid=CSYy1aZUca5te1BgA8KTJC3Wr3MnDwkeF1WBQkco7wi4-did=K8HzRai3HIWNCjXJJnxzoUCqY0oOCYyTlSGUnW1hI2Qs-cc=in-bl=jhs-sp=HotstarBundle-ctype=episode-de=7-pl=web-ap=26.09.23.1-ut=paid-~hmac=7891dd6b24bb28f34833245f60c2efb2f2550cba1d81dd0412942454dbe9ef28"}
-#KODIPROP:inputstream.adaptive.license_key=0000:0000
 
-https://hses8-vod-jiol.cdn.hotstar.com/videos/hotstarint/v3/1260014891/1260031491/1753693778435/52c00cab79ea700623db005b11805403/master-44db5bf509-3b0511-spd-smp-1753716803-phone.mpd
-
+https://hses3.hotstar.com/videos/disney/episode231/1260021981/1582834362871/6cec06515f9b57a3ddbde2922dc0920c/master-tv-1.mpd?hdnea=exp=1796550148~acl=%2fvideos%2fdisney%2fepisode231%2f1260021981%2a~data=ip%3dhDwVxZCp0jnvkd5kXSyQGeeeuagIa508F20olUmQu0vrI0ztcZ0Xcw6-userid%3dCSYy1aZUca5te1BgA8KTJC3Wr3MnDwkeF1WBQkco7wi4-did%3dK8HzRai3HIWNCjXJJnxzoUCqY0oOCYyTlSGUnW1hI2Qs-cc%3din-bl%3djhs-sp%3dHotstarBundle-ctype%3depisode-de%3d7-pl%3dweb-ap%3d26.11.20.0-ut%3dpaid-ttl%3d1800-type%3dpaid-~hmac=d6ff6621cf306a8e984b8511c22763b3503a596997297e6ce8ea4c9443a51451
 
 
 
