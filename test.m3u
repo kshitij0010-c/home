@@ -6,9 +6,7 @@
 #KODIPROP:inputstream.adaptive.license_key=e6b31ccd0a5445b3aef9c40e5a0e0000:5f743841c396447b950d9c2be950dee0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Virat
-https://livetv.hotstar.com/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/index.mpd?aws.manifestfilter=video_height:0-1080&hdnea=st=1796546684~exp=1796547284~acl=/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/*~data=ip=hDwVxZCp0jnvkd5kXSyQGeeeuagIa508F20olUmQu0vrI0ztcZ0Xcw6-userid=CSYy1aZUca5te1BgA8KTJC3Wr3MnDwkeF1WBQkco7wi4-did=K8HzRai3HIWNCjXJJnxzoUCqY0oOCYyTlSGUnW1hI2Qs-cc=in-bl=jhs-sp=HotstarBundle-ctype=live_tv-de=7-pl=web-ap=26.11.20.0-ut=paid-~hmac=9d29a3581c183cab0440e9fa3fa6f18b2b2a82fac87bf9926e6b04343da2a2ad
-
-
+https://livetv.hotstar.com/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/index.mpd?hdntl=exp=1796633185~acl=%2f*~id=2b2a82fac87bf9926e6b04343da2a2ad~data=hdntl~hmac=b7baa6406a4c8d3a7e5396f4f0f134b41592839e5ec3238e42c9182b0e232e78
 
 #EXTINF:-1 tvg-name="Disney Channel Digital" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1540/1785251571540-h.jpg" group-title="Kids", Disney Channel Digital
 #KODIPROP:inputstream=inputstream.adaptive
@@ -18,7 +16,7 @@ https://livetv.hotstar.com/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.drm_legacy=com.widevine.alpha|https://apix.hotstar.com/v2/fetch/license?token=PzP01hxSb5st3JWxdxkckOh2LG-jT4680kDphiCjnclS9VNrrAkOc-90aO1iGnRWw75KB6lU8JJF3-iu7zyjUY-jsmrxj5c-fh0tfLtpGKnzNdlRXleUT3YO53g5DKU0ZQMltiyE93YxEoPYQjb9HGKFUcWdFcuBf1sZWgNP_OqXkQPTpAqR5FOBNKhl3IuFk6od_CzHuo1uqsrZkYdVxZmeogcX-eNVa_00GRihuyQWQo6zIepWFXfh4lb8cKZh2bUptkEiCz24gOoroJIya650wnwz51eGhpODIxqycXd2-NNglKSxxacuWGCXQwWSpkvLSv-zWzK9rWBGVa-B9UAYh3LOnw6FFmfGc7Kw26as43Bb7dNea8rECyrZIRb7X_27p6CO2Ye1DWxfvDn3gXFoV0yf2sdk8EQ3jEOsZ17HflJ1qk7Xobiz2ZTCqvOVm4CO6ajIz6rAgw4_TyG9c6r8CzcBZVkyrAPRR1afyDkV7dJXCcDz-unFkRKStzLugFbhieYGlVhtLAegFkxXesLk8zriguJjwWUJpBcTXE-5uwafxA==
 #KODIPROP:inputstream.adaptive.license_key=https://apix.hotstar.com/v2/fetch/license?token=PzP01hxSb5st3JWxdxkckOh2LG-jT4680kDphiCjnclS9VNrrAkOc-90aO1iGnRWw75KB6lU8JJF3-iu7zyjUY-jsmrxj5c-fh0tfLtpGKnzNdlRXleUT3YO53g5DKU0ZQMltiyE93YxEoPYQjb9HGKFUcWdFcuBf1sZWgNP_OqXkQPTpAqR5FOBNKhl3IuFk6od_CzHuo1uqsrZkYdVxZmeogcX-eNVa_00GRihuyQWQo6zIepWFXfh4lb8cKZh2bUptkEiCz24gOoroJIya650wnwz51eGhpODIxqycXd2-NNglKSxxacuWGCXQwWSpkvLSv-zWzK9rWBGVa-B9UAYh3LOnw6FFmfGc7Kw26as43Bb7dNea8rECyrZIRb7X_27p6CO2Ye1DWxfvDn3gXFoV0yf2sdk8EQ3jEOsZ17HflJ1qk7Xobiz2ZTCqvOVm4CO6ajIz6rAgw4_TyG9c6r8CzcBZVkyrAPRR1afyDkV7dJXCcDz-unFkRKStzLugFbhieYGlVhtLAegFkxXesLk8zriguJjwWUJpBcTXE-5uwafxA==
-https://livetv.hotstar.com/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/index.mpd?aws.manifestfilter=video_height:0-1080&hdnea=st=1796546684~exp=1796547284~acl=/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/*~data=ip=hDwVxZCp0jnvkd5kXSyQGeeeuagIa508F20olUmQu0vrI0ztcZ0Xcw6-userid=CSYy1aZUca5te1BgA8KTJC3Wr3MnDwkeF1WBQkco7wi4-did=K8HzRai3HIWNCjXJJnxzoUCqY0oOCYyTlSGUnW1hI2Qs-cc=in-bl=jhs-sp=HotstarBundle-ctype=live_tv-de=7-pl=web-ap=26.11.20.0-ut=paid-~hmac=9d29a3581c183cab0440e9fa3fa6f18b2b2a82fac87bf9926e6b04343da2a2ad
+https://livetv.hotstar.com/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/index.mpd?hdntl=exp=1796633185~acl=%2f*~id=2b2a82fac87bf9926e6b04343da2a2ad~data=hdntl~hmac=b7baa6406a4c8d3a7e5396f4f0f134b41592839e5ec3238e42c9182b0e232e78
 
 
 #EXTINF:-1 tvg-id="1373" tvg-name="Disney Channel" tvg-logo="http://img.media.jio.com/tvpimages/1/35/302071_1753185242621_l_medium.jpg" group-title="Kids", Disney Channel
