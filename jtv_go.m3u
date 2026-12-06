@@ -823,6 +823,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=okhttp/4.2.2
 #EXTVLCOPT:http-user-agent=okhttp/4.2.2
+#EXTVLCOPT:http-cookie=hdntl=exp=1796633185~acl=%2f*~id=2b2a82fac87bf9926e6b04343da2a2ad~data=hdntl~hmac=b7baa6406a4c8d3a7e5396f4f0f134b41592839e5ec3238e42c9182b0e232e78
 #EXTHTTP:{"cookie":"hdntl=exp=1796633185~acl=%2f*~id=2b2a82fac87bf9926e6b04343da2a2ad~data=hdntl~hmac=b7baa6406a4c8d3a7e5396f4f0f134b41592839e5ec3238e42c9182b0e232e78"}
 https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8
 
