@@ -14,8 +14,8 @@
       <InbandEventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" value="37"/>
       <Role schemeIdUri="urn:mpeg:dash:role:2011" value="main"/>
       <SegmentTemplate timescale="48000"
-        initialization="https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/Star_Gold_HD_BTS-$RepresentationID$.dash?__hdnea__=PASTE_STAR_GOLD_HDNEA_TOKEN_HERE"
-        media="https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/Star_Gold_HD_BTS-$RepresentationID$-$Time$.dash?__hdnea__=PASTE_STAR_GOLD_HDNEA_TOKEN_HERE">
+        initialization="https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/Star_Gold_HD_BTS-$RepresentationID$.dash?__hdnea__=st=1796543799~exp=1796565399~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=032a792d56d806c23eb1d49d73796d1447ac0cfc73883cee6955a50220740b35&amp;__hdnea__=st=1796543799~exp=1796565399~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=032a792d56d806c23eb1d49d73796d1447ac0cfc73883cee6955a50220740b35"
+        media="https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/Star_Gold_HD_BTS-$RepresentationID$-$Time$.dash?__hdnea__=st=1796543799~exp=1796565399~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=032a792d56d806c23eb1d49d73796d1447ac0cfc73883cee6955a50220740b35&amp;__hdnea__=st=1796543799~exp=1796565399~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=032a792d56d806c23eb1d49d73796d1447ac0cfc73883cee6955a50220740b35">
         <!-- 2026-12-06T12:52:14.544000Z / 1796561534 - 2026-12-06T13:02:16.549312Z -->
         <SegmentTimeline>
           <S t="86234953658112" d="96255"/>
