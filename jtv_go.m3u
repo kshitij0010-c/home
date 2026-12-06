@@ -19,11 +19,10 @@ window.location.href = "https://t.me/+Xl8I7D3pNGoxYzU1";
 #EXTINF:-1 tvg-id="146" tvg-name="History TV18 HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_HD.png" group-title="Kshitij0010 I English",History TV18 HD 2
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=com.widevine.alpha|https://tv.media.jio.com/proxy?provider=reliance&content_id=9899988092&__hdnea__=st=1796495287~exp=1796516887~acl=/*~hmac=62d5e1898dbf0eb6122da6debf93818f385a19a7a2e0106658fb8ecddac3da71
-#KODIPROP:inputstream.adaptive.license_key=https://tv.media.jio.com/proxy?provider=reliance&content_id=9899988092&__hdnea__=st=1796495287~exp=1796516887~acl=/*~hmac=62d5e1898dbf0eb6122da6debf93818f385a19a7a2e0106658fb8ecddac3da71
-#EXTHTTP:{"cookie":"__hdnea__=st=1796495287~exp=1796516887~acl=/*~hmac=62d5e1898dbf0eb6122da6debf93818f385a19a7a2e0106658fb8ecddac3da71"}
-https://jiotvmblive.cdn.jio.com/bpk-tv/History_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1796495287~exp=1796516887~acl=/*~hmac=62d5e1898dbf0eb6122da6debf93818f385a19a7a2e0106658fb8ecddac3da71
-
+#KODIPROP:inputstream.adaptive.drm_legacy=com.widevine.alpha|https://jiotvcod.cdn.jio.com/bpk-tv/History_HD_MOB/Fallback/index.m3u8
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotvcod.cdn.jio.com/bpk-tv/History_HD_MOB/Fallback/index.m3u8
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_HD_MOB/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="578" tvg-name="History TV18 HD Hindi ct" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_18_Hindi.png" group-title="Infotainment", History TV18 HD Hindi ct
 #KODIPROP:inputstream.adaptive.manifest_type=hls
