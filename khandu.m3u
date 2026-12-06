@@ -13,10 +13,14 @@ https://raw.githubusercontent.com/kshitij0010-c/home/main/ChingleeTV.mp4
 
 
 
-#EXTINF:-1 tvg-name="Panchayat" tvg-id="" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/3f3578889ac36c3b0c8d546327b870b096db7666ea92f04020f1151054c542c2._SX1080_FMjpg_.jpg" group-title="Kshitij0010", Panchayat
+#EXTINF:-1 tvg-name="Panchayat" tvg-id="" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/3f3578889ac36c3b0c8d546327b870b096db7666ea92f04020f1151054c542c2._SX1080_FMjpg_.jpg" group-title="Kshitij0010", HANUMAN ANSH
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://wv-sony.service.expressplay.com/hms/wv/rights/?ExpressPlayToken=CAA2T1gfKb4AJDFhZWU2MmNiLTA2YzQtNDFmZC1iZjdkLWRhZDg2NWFlNWNmYwAAAICtaVIhZScTUmlAvr4tjhHBSmUw1SIb4CEMmEfOPcx5_n6IICaMPRMwtW3B0LjWx2Vb-HN4aQbQs1nFHOnQBFAru8S-Q4mAkc2JngGL8C_2Cl0ySTdhZmaELpLREKDtDueBEVeQB1EJc7-FMz5wvy7q6kndM-PziAI5blesOcLTYINLaJihk78oJDpSABRpBywhFPIr&id=71f87a44f87c6febaf4dd26f43fd397290847798
+#KODIPROP:inputstream.adaptive.drm_legacy=com.widevine.alpha|https://wv-sony.service.expressplay.com/hms/wv/rights/?ExpressPlayToken=CAA2T1gfKb4AJDFhZWU2MmNiLTA2YzQtNDFmZC1iZjdkLWRhZDg2NWFlNWNmYwAAAICtaVIhZScTUmlAvr4tjhHBSmUw1SIb4CEMmEfOPcx5_n6IICaMPRMwtW3B0LjWx2Vb-HN4aQbQs1nFHOnQBFAru8S-Q4mAkc2JngGL8C_2Cl0ySTdhZmaELpLREKDtDueBEVeQB1EJc7-FMz5wvy7q6kndM-PziAI5blesOcLTYINLaJihk78oJDpSABRpBywhFPIr&id=71f87a44f87c6febaf4dd26f43fd397290847798
 #EXTVLCOPT:http-user-agent=okhttp/4.2.2
-https://file-ap-sgp-1.gofile.io/download/web/898dd5ac-5470-43bf-b036-398cad5ad0f2/Panchayat.S05.Complete.720p.HEVC.WeB-DL.AAC2.0.x265.ESub-SkymoviesHD.mkv
-
+https://sonygdrm.sonyliv.com/DASH/f16091f2059b46618057c6b0bbfe8aed/1795627708/baseline-std-v4/Movie_Hanuman_Ansh_drm_hin_baseline-800300010.mpd?hdnea=exp=1796588116~acl=/DASH/f16091f2059b46618057c6b0bbfe8aed/1795627708/baseline-std-v4/Movie_Hanuman_Ansh_drm_hin_baseline-800300010.mpd*~id=696ce4823c4f42678875719d75b53e97-1790582360534-0198c62f387f7af1ae380d54212b0aa5~hmac=32436b518d9e58072d9ed0f0d7538513ae64444598b0fc8ef4c1c2efc7b99606
 
 #EXTINF:-1 tvg-id="578" tvg-name="History TV18 HD Hindi" tvg-logo="https://raw.githubusercontent.com/kshitij0010-c/home/main/History_TV18_Hindi.png" group-title="Infotainment",History TV18 HD Hindi | Ancient Alien
 #EXTVLCOPT:http-user-agent=okhttp/4.2.2
