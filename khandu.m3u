@@ -10,6 +10,13 @@
 https://raw.githubusercontent.com/kshitij0010-c/home/main/ChingleeTV.mp4
 
 
+#EXTINF:-1 tvg-id="146" tvg-name="History TV18 HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_HD.png" group-title="Kshitij0010 I English",History TV18 HD 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=com.widevine.alpha|https://tv.media.jio.com/fallback/bpk-tv/History_HD_MOB/Fallback/hls/aes128.key-03ad094cfb6353b889919ec4908e3cbf-1796515200.pkey
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://tv.media.jio.com/fallback/bpk-tv/History_HD_MOB/Fallback/hls/aes128.key-03ad094cfb6353b889919ec4908e3cbf-1796515200.pkey
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_HD_MOB/WDVLive/index.mpd
 
 
 
