@@ -900,6 +900,16 @@ http://sflex.fun/Sflex-Jio/304059/manifest.mpd
 
 
 
+#EXTINF:-1 tvg-id="3436" tvg-name="Cartoon Network HD+ Hindi" tvg-logo="https://raw.githubusercontent.com/kshitij0010-c/home/main/CNHDHindi1.png" group-title="Kids",Cartoon Network HD+ Hindi catchup
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6d03062a210e5ca5bebe18295a7ed53f:2d5145403548d142cbe2a5f1e25b0d1f
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|6d03062a210e5ca5bebe18295a7ed53f:2d5145403548d142cbe2a5f1e25b0d1f
+ 
+https://jiotvcod.cdn.jio.com/bpk-tv/CNHDMarathi_MOB/WDVCatchup/index.mpd?begin=20261206T213000&end=20261206T223000&__hdnea__=st=1796665902~exp=1796666022~acl=/bpk-tv/CNHDMarathi_MOB/WDVCatchup/*~hmac=cfde845547fb695ae27ef6ec5870c530b3d2b719e4d612ef60e1a0c80cb920db
+
+
 #EXTINF:-1 tvg-name="Pogo" tvg-id="559" tvg-logo="http://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png" group-title="Kids",Pogo
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
