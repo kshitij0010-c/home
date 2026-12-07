@@ -10,15 +10,14 @@
 https://raw.githubusercontent.com/kshitij0010-c/home/main/ChingleeTV.mp4
 
 
-#EXTINF:-1 tvg-id="146" tvg-name="History TV18 HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_HD.png" group-title="Kshitij0010 I English",History TV18 HD 2
+#EXTINF:-1 tvg-id="146" tvg-name="History TV18 HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_HD.png" group-title="Kshitij0010 I English",Zee Cinema HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=com.widevine.alpha|https://tv.media.jio.com/fallback/bpk-tv/History_HD_MOB/Fallback/hls/aes128.key-03ad094cfb6353b889919ec4908e3cbf-1796515200.pkey
+#KODIPROP:inputstream.adaptive.drm_legacy=com.widevine.alpha|https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/Fallback/index.m3u8?minrate=80000&maxrate=3024000&__hdnea__=st=1796659786~exp=1796659906~acl=/bpk-tv/ZeeCinemaHD_MOB/Fallback/*~hmac=f197e43d9eaf98eb2a0f4cd9b5d7b224cc10bf2287324c2b4421977598555183
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tv.media.jio.com/fallback/bpk-tv/History_HD_MOB/Fallback/hls/aes128.key-03ad094cfb6353b889919ec4908e3cbf-1796515200.pkey
+#KODIPROP:inputstream.adaptive.license_key=https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/Fallback/index.m3u8?minrate=80000&maxrate=3024000&__hdnea__=st=1796659786~exp=1796659906~acl=/bpk-tv/ZeeCinemaHD_MOB/Fallback/*~hmac=f197e43d9eaf98eb2a0f4cd9b5d7b224cc10bf2287324c2b4421977598555183
 #EXTVLCOPT:http-user-agent=okhttp/4.2.2
-https://jiotvmblive.cdn.jio.com/bpk-tv/History_HD_MOB/WDVLive/index.mpd
-
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/WDVLive/index.mpd?minrate=80000&maxrate=260000&__hdnea__=st=1796659786~exp=1796659906~acl=/bpk-tv/ZeeCinemaHD_MOB/WDVLive/*~hmac=644799edb44cdf98d8bd8540a20e0b5a66ee3c61f94b8c57bebbc71b39a15d4a
 
 
 #EXTINF:-1 tvg-name="Panchayat" tvg-id="" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/3f3578889ac36c3b0c8d546327b870b096db7666ea92f04020f1151054c542c2._SX1080_FMjpg_.jpg" group-title="Kshitij0010", HANUMAN ANSH
