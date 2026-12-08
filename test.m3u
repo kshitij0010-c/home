@@ -114,9 +114,9 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Jallosh_MOB/WDVLive/index.mpd?minrate=840
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://api-jiotv.media.jio.com/key-delivery/v4/widevine?lt=st=1796753240~exp=1796753840~lvf=streaming~stm.ld=0~streamType=live~id=20260810_5000000902~hmac=1edaed75330fba332a60cdebf4398f984186cfa0e9c6d562897442a8d2983b2a|Content-Type=application/octet-stream&User-Agent=plaYtv/7.1.8 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7&Cookie=__hdnea__=st=1796753240~exp=1796753360~acl=/bpk-tv/ZeeCinemaHD_MOB/WDVLive/*~hmac=a3ddc2e96648eeb29ae0799861b7f75ae29e0c884c451f9a1e164f674c3ba4d0|R{SSM}|
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=plaYtv/7.1.8 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7&Cookie=__hdnea__=st=1796753240~exp=1796753360~acl=/bpk-tv/ZeeCinemaHD_MOB/WDVLive/*~hmac=a3ddc2e96648eeb29ae0799861b7f75ae29e0c884c451f9a1e164f674c3ba4d0
-https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/WDVLive/index.mpd?minrate=840000&maxrate=3024000&__hdnea__=st=1796753240~exp=1796753360~acl=/bpk-tv/ZeeCinemaHD_MOB/WDVLive/*~hmac=a3ddc2e96648eeb29ae0799861b7f75ae29e0c884c451f9a1e164f674c3ba4d0
+#KODIPROP:inputstream.adaptive.license_key=https://api-jiotv.media.jio.com/key-delivery/v4/widevine?lt=st=1796758710~exp=1796759310~lvf=streaming~stm.ld=0~streamType=live~id=20260810_5000000902~hmac=d8ef96de2b0b39f244d341f16c6fe2c7fad2c6ae95a5991946946b233c7ba9b8|Content-Type=application/octet-stream&User-Agent=plaYtv/7.1.8 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7&Cookie=__hdnea__=st=1796758710~exp=1796758830~acl=/bpk-tv/ZeeCinemaHD_MOB/WDVLive/*~hmac=e08aa761b9c842a54bb70b3f96da7aaa4fa267413840269b4513f999739ebb35|R{SSM}|
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=plaYtv/7.1.8 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7&Cookie=__hdnea__=st=1796758710~exp=1796758830~acl=/bpk-tv/ZeeCinemaHD_MOB/WDVLive/*~hmac=e08aa761b9c842a54bb70b3f96da7aaa4fa267413840269b4513f999739ebb35
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/WDVLive/index.mpd?minrate=840000&maxrate=3024000&__hdnea__=st=1796758710~exp=1796758830~acl=/bpk-tv/ZeeCinemaHD_MOB/WDVLive/*~hmac=e08aa761b9c842a54bb70b3f96da7aaa4fa267413840269b4513f999739ebb35
 
 
 #EXTINF:-1 tvg-id="1360" tvg-name="Zee Marathi HD" tvg-logo="" group-title="", Zee Marathi HD
