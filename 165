@@ -7,7 +7,12 @@
   "drm": "com.widevine.alpha",
   "clearKeys": {},
   "keys": [],
+  "cookie": "__hdnea__=st=1796803144~exp=1796803264~acl=/bpk-tv/ZeeCinemaHD_MOB/WDVLive/*~hmac=e7a9dfca88f2b713425af90ca21498ade2852f8ab6772ba5f80c697bb58ff51d",
+  "token": "st=1796803144~exp=1796803264~acl=/bpk-tv/ZeeCinemaHD_MOB/WDVLive/*~hmac=e7a9dfca88f2b713425af90ca21498ade2852f8ab6772ba5f80c697bb58ff51d",
   "tokenSource": "MOB_channel_real",
-  "originalWidevineLicenseUrl": "https://api-jiotv.media.jio.com/key-delivery/v4/widevine?lt=st=1796802246~exp=1796802846~lvf=streaming~stm.ld=0~streamType=live~id=20260810_5000000902~hmac=33bd39d7cdbcee36bc1c81cdfe75655edcb4333d7530b944d586fdaa80b665a1",
-  "mpdUrl": "https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/WDVLive/index.mpd?__hdnea__=st=1796785212~exp=1796871612~acl=/*~hmac=9110b6ed893624333546c534395c001740a1237c723fd914761ba35833408b68&__hdnea__=st=1796785212~exp=1796871612~acl=/*~hmac=9110b6ed893624333546c534395c001740a1237c723fd914761ba35833408b68"
+  "originalWidevineLicenseUrl": "https://api-jiotv.media.jio.com/key-delivery/v4/widevine?lt=st=1796803144~exp=1796803744~lvf=streaming~stm.ld=0~streamType=live~id=20260810_5000000902~hmac=4a537834b1dc0dbe5219e3c8271a3de91397468af8dc04f9af78c8e8c649d983",
+  "licenseProxyUrl": "http://10.232.67.26:18080/mobile/live/key/165",
+  "mpdUrl": "https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/WDVLive/index.mpd?minrate=840000&maxrate=3024000&__hdnea__=st=1796803144~exp=1796803264~acl=/bpk-tv/ZeeCinemaHD_MOB/WDVLive/*~hmac=e7a9dfca88f2b713425af90ca21498ade2852f8ab6772ba5f80c697bb58ff51d",
+  "hlsUrl": "https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/Fallback/index.m3u8?minrate=80000&maxrate=3024000&__hdnea__=st=1796803144~exp=1796803264~acl=/bpk-tv/ZeeCinemaHD_MOB/WDVLive/*~hmac=e7a9dfca88f2b713425af90ca21498ade2852f8ab6772ba5f80c697bb58ff51d",
+  "proxyMpdUrl": "http://10.232.67.26:18080/mobile/live/mpd/165.mpd?__hdnea__=st=1796798701~exp=1796885101~acl=/*~hmac=251d481ea4d641e91be4340bcfb99d1462604c6d5dce6a673a74672c78fd0413"
 }
