@@ -10,13 +10,11 @@
 https://raw.githubusercontent.com/kshitij0010-c/home/main/ChingleeTV.mp4
 
 
-#EXTINF:-1 tvg-id="146" tvg-name="History HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_HD.png" group-title="JioTV", History HD
-#KODIPROP:inputstream=inputstream.adaptive
+#EXTINF:-1 tvg-id="165" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinemaHD.png" group-title="JioTV Mobile | Sportlink I Movies",Zee Cinema HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tv.media.jio.com/proxy?provider=reliance&content_id=9899988092&__hdnea__=st=1796799301~exp=1796799421~acl=/*~hmac=eecc07fb8dc9d53d7d57d4cf5aea2595ca5e8eecca1ec63d32e2af6b61a3970c
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=okhttp/4.2.2
-https://jiotvmblive.cdn.jio.com/bpk-tv/History_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1796799301~exp=1796799421~acl=/*~hmac=eecc07fb8dc9d53d7d57d4cf5aea2595ca5e8eecca1ec63d32e2af6b61a3970c
+#KODIPROP:inputstream.adaptive.license_key=https://api-jiotv.media.jio.com/key-delivery/v4/widevine?lt=st=1796801371~exp=1796801971~lvf=streaming~stm.ld=0~streamType=live~id=20260810_5000000902~hmac=ea320f3db24fbcabec58fab20e158874c794753d918a3d4e17e5624889f7dca1&appkey=NzNiMDhlYzQyNjJm&channel_id=165&crmid=1060115101&userId=1060115101&deviceId=a1b2c3d4e5f60708&devicetype=phone&isott=false&languageId=6&lbcookie=1&os=android&osVersion=13&subscriberId=1060115101&uniqueId=9c038576-cfbd-4e2d-993b-a13af1b43ee8&User-Agent=plaYtv%2F7.1.8%20%28Linux%3BAndroid%208.1.0%29%20ExoPlayerLib%2F2.11.7&usergroup=tvYR7NSNn7rymo3F&versionCode=422&accessToken=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9...&accesstoken=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9...&ssotoken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...&channelId=165&channelid=165&appName=RJIL_JioTV&x-platform=android&srno=2612090731249&Content-Type=application%2Foctet-stream&Connection=keep-alive|
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/WDVLive/index.mpd?__hdnea__=st=1796785212~exp=1796871612~acl=/*~hmac=9110b6ed893624333546c534395c001740a1237c723fd914761ba35833408b68&__hdnea__=st=1796785212~exp=1796871612~acl=/*~hmac=9110b6ed893624333546c534395c001740a1237c723fd914761ba35833408b68
 
 
 #EXTINF:-1 tvg-name="Panchayat" tvg-id="" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/3f3578889ac36c3b0c8d546327b870b096db7666ea92f04020f1151054c542c2._SX1080_FMjpg_.jpg" group-title="Kshitij0010", HANUMAN ANSH
