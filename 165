@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "ready": true,
+  "channelId": "165",
+  "variant": "MOB",
+  "apiBase": "https://api-jiotv.media.jio.com",
+  "drm": "com.widevine.alpha",
+  "clearKeys": {},
+  "keys": [],
+  "tokenSource": "MOB_channel_real",
+  "originalWidevineLicenseUrl": "https://api-jiotv.media.jio.com/key-delivery/v4/widevine?lt=st=1796802246~exp=1796802846~lvf=streaming~stm.ld=0~streamType=live~id=20260810_5000000902~hmac=33bd39d7cdbcee36bc1c81cdfe75655edcb4333d7530b944d586fdaa80b665a1",
+  "mpdUrl": "https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/WDVLive/index.mpd?__hdnea__=st=1796785212~exp=1796871612~acl=/*~hmac=9110b6ed893624333546c534395c001740a1237c723fd914761ba35833408b68&__hdnea__=st=1796785212~exp=1796871612~acl=/*~hmac=9110b6ed893624333546c534395c001740a1237c723fd914761ba35833408b68"
+}
