@@ -13,7 +13,7 @@ https://raw.githubusercontent.com/kshitij0010-c/home/main/ChingleeTV.mp4
 #EXTINF:-1 tvg-id="165" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinemaHD.png" group-title="JioTV Mobile | Sportlink I Movies",Zee Cinema HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=hhttps://raw.githubusercontent.com/kshitij0010-c/home/main/165
+#KODIPROP:inputstream.adaptive.license_key=https://raw.githubusercontent.com/kshitij0010-c/home/main/165
 https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/WDVLive/index.mpd?__hdnea__=st=1796785212~exp=1796871612~acl=/*~hmac=9110b6ed893624333546c534395c001740a1237c723fd914761ba35833408b68&__hdnea__=st=1796785212~exp=1796871612~acl=/*~hmac=9110b6ed893624333546c534395c001740a1237c723fd914761ba35833408b68
 
 
