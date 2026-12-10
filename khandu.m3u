@@ -7,8 +7,7 @@
 
 #EXTINF:-1 tvg-name="Local" tvg-id="" tvg-logo="https://c.tenor.com/qHawsCdmhB0AAAAC/tenor.gif" group-title="Kshitij0010", Local
 #EXTVLCOPT:http-user-agent=okhttp/4.2.2
-https://raw.githubusercontent.com/kshitij0010-c/home/main/ChingleeTV.mp4
-
+https://pixeldrain.dev/api/file/u6qcgmWK?download
 
 #EXTM3U
 #EXTINF:-1 tvg-id="81318112" tvg-name="Net89 Stream" tvg-logo="" group-title="Custom",Net89 Stream
