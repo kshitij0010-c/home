@@ -10,12 +10,14 @@
 https://raw.githubusercontent.com/kshitij0010-c/home/main/ChingleeTV.mp4
 
 
-#EXTINF:-1 tvg-id="165" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinemaHD.png" group-title="JioTV Mobile | Sportlink I Movies",Zee Cinema HD
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://raw.githubusercontent.com/kshitij0010-c/home/main/165
-https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/WDVLive/index.mpd?__hdnea__=st=1796785212~exp=1796871612~acl=/*~hmac=9110b6ed893624333546c534395c001740a1237c723fd914761ba35833408b68&__hdnea__=st=1796785212~exp=1796871612~acl=/*~hmac=9110b6ed893624333546c534395c001740a1237c723fd914761ba35833408b68
-
+#EXTM3U
+#EXTINF:-1 tvg-id="81318112" tvg-name="Net89 Stream" tvg-logo="" group-title="Custom",Net89 Stream
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://net89.cc/play.php?id=81318112&in=416d27d9f75de742075687168e610d70::fb3cbc7eb3806b7f2574a68de6c0db13::1796894212::ni::p::79e9ae748a56c25c16841af5d91154a2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0
+#EXTVLCOPT:http-referrer=https://net89.cc/play.php?id=81318112&in=416d27d9f75de742075687168e610d70::fb3cbc7eb3806b7f2574a68de6c0db13::1796894212::ni::p::79e9ae748a56c25c16841af5d91154a2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0
+https://net89.cc/hls/81318112.m3u8?in=416d27d9f75de742075687168e610d70::705b170cd7854bca6c419c56ade605a2::1796894214::ni::p::79e9ae748a56c25c16841af5d91154a2::dp
 
 #EXTINF:-1 tvg-name="Panchayat" tvg-id="" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/3f3578889ac36c3b0c8d546327b870b096db7666ea92f04020f1151054c542c2._SX1080_FMjpg_.jpg" group-title="Kshitij0010", HANUMAN ANSH
 #KODIPROP:inputstream=inputstream.adaptive
